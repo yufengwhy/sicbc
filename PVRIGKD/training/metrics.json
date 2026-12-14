@@ -1,0 +1,35 @@
+{
+  "scope": "training_set",
+  "weighting": "sequence_count",
+  "minimum_group_size": 3,
+  "included_groups": 4,
+  "included_sequences": 77,
+  "weighted_spearman": 0.990746986896519,
+  "groups": [
+    {
+      "group": "PVRIG-F011__pActivity",
+      "sequences": 10,
+      "spearman": 0.9515151515151515
+    },
+    {
+      "group": "PVRIG-F011；PVRIG-F038__pActivity",
+      "sequences": 2,
+      "spearman": null
+    },
+    {
+      "group": "PVRIG-F020__pActivity",
+      "sequences": 32,
+      "spearman": 0.9948680351906158
+    },
+    {
+      "group": "PVRIG-F044__pActivity",
+      "sequences": 30,
+      "spearman": 0.9978863116593581
+    },
+    {
+      "group": "PVRIG-F049__pActivity",
+      "sequences": 5,
+      "spearman": 1.0
+    }
+  ]
+}
