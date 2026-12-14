@@ -1,0 +1,64 @@
+{
+  "epoch": 25,
+  "seed": 7,
+  "train_endpoint": "KD",
+  "training_sequences": 79,
+  "source_size_per_parent": 100000,
+  "pool_type": "reconstructed",
+  "top_k": 2000,
+  "checkpoint": "model/B_sigmoid_M0_seed7_KD79.pt",
+  "checkpoint_sha256": "360751135db2e05c9a6609147cf15179cd47d6649c333e5c0c9e15f880fb5a89",
+  "calibration_std": 3.9990756511688232,
+  "parents": {
+    "20H5_LOCK12": {
+      "pool_sha256": "06c80824d296f9cb33724e807af781b65331b6753bbf2812f6dbbf51266668aa",
+      "exported": 2000,
+      "submitted": 14,
+      "best": 351,
+      "worst": 1802,
+      "cutoff_delta": 0.45633944869041443,
+      "next_delta": 0.45632606744766235,
+      "tie_at_cutoff": false,
+      "top1000": 7,
+      "top2000": 14
+    },
+    "PVRIG-A50": {
+      "pool_sha256": "f6f5c2251e94603e574c6de5e0eda865705e5030e9b49b48242c6c7dba87cd45",
+      "exported": 2000,
+      "submitted": 13,
+      "best": 1,
+      "worst": 56,
+      "cutoff_delta": 0.3786076307296753,
+      "next_delta": 0.37859833240509033,
+      "tie_at_cutoff": false,
+      "top1000": 13,
+      "top2000": 13
+    },
+    "PVRIG-A104": {
+      "pool_sha256": "641ead20b1bdbf51431d4f1c70b168d1bbde9039515746744a49f2e7aef85144",
+      "exported": 2000,
+      "submitted": 12,
+      "best": 1,
+      "worst": 17,
+      "cutoff_delta": 0.2764366865158081,
+      "next_delta": 0.27642378211021423,
+      "tie_at_cutoff": false,
+      "top1000": 12,
+      "top2000": 12
+    },
+    "A32-131": {
+      "pool_sha256": "42a0f2082fab9f05893eea94b1ac822e8798f70a7ed48426fd3fb37f450a6b99",
+      "exported": 2000,
+      "submitted": 11,
+      "best": 2,
+      "worst": 55,
+      "cutoff_delta": 0.8662809729576111,
+      "next_delta": 0.866253674030304,
+      "tie_at_cutoff": false,
+      "top1000": 11,
+      "top2000": 11
+    }
+  },
+  "training_protocol": "deterministic",
+  "submitted_hits": 50
+}
