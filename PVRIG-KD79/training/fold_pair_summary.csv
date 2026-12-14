@@ -1,2 +1,0 @@
-fold,train_sequences,test_sequences,held_out_sequences,train_pairs,train_transitive_pairs,train_pair_groups,train_listwise_groups,mean_soft_p,soft_p_away_from_half
-0,79,79,0,987,0,5,5,0.4892177075058345,0.40267729947242287

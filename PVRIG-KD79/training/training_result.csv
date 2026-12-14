@@ -1,2 +1,0 @@
-fold,best_epoch,best_train_loss,score_calibration_mean,score_calibration_std,train_pairs,train_listwise_groups,train_sequences,test_sequences,unfreeze_last_layers
-0,25,0.23207349922760884,0.2033836841583252,3.9990756511688232,987,5,79,79,2
